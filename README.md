@@ -1,4 +1,4 @@
-# Hi, I'm Andreia (Déia) Lima 👋
+# Hi, I'm Andreia 👋
 
 ## Data Analyst | Data Scientist | Co-Founder — AI Lead at Talent Passport | Machine Learning & LLM
 
@@ -12,11 +12,11 @@ Tools: Python, SQL, scikit-learn, pandas, Tableau and Power BI (junior level). L
 
 ---
 
-Olá, sou Andreia (Déia) Lima — cientista de dados em transição da educação para dados, baseada em Pittsburgh, PA. Sou Co-Founder e AI Lead do **Talent Passport** (desde junho de 2026), onde lidero a camada de AI de uma plataforma de preparação para entrevistas e a pesquisa de mercado. O projeto nasceu no Hackathon Juninhos-Nortjobs 2026, onde venceu em 1º lugar. Meu projeto final da TripleTen (aprovado) detecta prompts maliciosos — jailbreak / prompt injection — para infraestrutura de IA generativa (F1 0,96, AUC-ROC 0,99 no teste). Busco vagas remotas em dados, também aberta a ML Engineer, AI Engineer (Júnior/Associate) e LLM / IA Generativa.
+Olá, sou Andreia — cientista de dados em transição da educação para dados, baseada em Pittsburgh, PA. Sou Co-Founder e AI Lead do **Talent Passport** (desde junho de 2026), onde lidero a camada de AI de uma plataforma de preparação para entrevistas e a pesquisa de mercado. O projeto nasceu no Hackathon Juninhos-Nortjobs 2026, onde venceu em 1º lugar. Meu projeto final da TripleTen (aprovado) detecta prompts maliciosos — jailbreak / prompt injection — para infraestrutura de IA generativa (F1 0,96, AUC-ROC 0,99 no teste). Busco vagas remotas em dados, também aberta a ML Engineer, AI Engineer (Júnior/Associate) e LLM / IA Generativa.
 
 ---
 
-Hola, soy Andreia (Déia) Lima — científica de datos en transición de la educación a los datos, con base en Pittsburgh, PA. Soy Co-Founder y AI Lead de **Talent Passport** (desde junio de 2026), donde lidero la capa de AI de una plataforma de preparación para entrevistas y la investigación de mercado. El proyecto nació en el Hackathon Juninhos-Nortjobs 2026, donde ganó el 1er lugar. Mi proyecto final de TripleTen (aprobado) detecta prompts maliciosos — jailbreak / prompt injection — para infraestructura de IA generativa (F1 0,96, AUC-ROC 0,99 en la prueba). Busco puestos remotos en datos, también abierta a ML Engineer, AI Engineer (Junior/Associate) y LLM / IA Generativa.
+Hola, soy Andreia — científica de datos en transición de la educación a los datos, con base en Pittsburgh, PA. Soy Co-Founder y AI Lead de **Talent Passport** (desde junio de 2026), donde lidero la capa de AI de una plataforma de preparación para entrevistas y la investigación de mercado. El proyecto nació en el Hackathon Juninhos-Nortjobs 2026, donde ganó el 1er lugar. Mi proyecto final de TripleTen (aprobado) detecta prompts maliciosos — jailbreak / prompt injection — para infraestructura de IA generativa (F1 0,96, AUC-ROC 0,99 en la prueba). Busco puestos remotos en datos, también abierta a ML Engineer, AI Engineer (Junior/Associate) y LLM / IA Generativa.
 
 ---
 
